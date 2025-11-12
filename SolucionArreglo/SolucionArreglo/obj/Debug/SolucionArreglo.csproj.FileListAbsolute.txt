@@ -1,0 +1,8 @@
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\bin\Debug\SolucionArreglo.exe.config
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\bin\Debug\SolucionArreglo.exe
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\bin\Debug\SolucionArreglo.pdb
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\obj\Debug\SolucionArreglo.csproj.AssemblyReference.cache
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\obj\Debug\SolucionArreglo.csproj.CoreCompileInputs.cache
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\obj\Debug\SolucionArreglo.exe
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\obj\Debug\SolucionArreglo.pdb
+C:\Users\pamep\source\repos\SolucionArreglo\SolucionArreglo\obj\Debug\SolucionArreglo.exe.config
